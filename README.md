@@ -2,7 +2,7 @@
 
 # AdsPower 指纹检测实验
 
-**简体中文** · [English](#en)
+<p align="center"><a href="#en">English</a></p>
 
 用可控的本机页面测试 AdsPower。目标是找出在指定配置下仍可读取的指纹信号，以及浏览器在不同 API、执行环境和读取方式之间暴露的不一致。
 
@@ -53,7 +53,7 @@
 
 # AdsPower Fingerprint Lab
 
-[简体中文](#zh) · **English**
+<p align="center"><a href="#zh">简体中文</a></p>
 
 Testing AdsPower with controlled local probe pages to identify fingerprint signals that remain readable under specific configurations, as well as inconsistencies exposed across browser APIs, execution contexts, and readback paths.
 
